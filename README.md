@@ -24,4 +24,7 @@ The site is plain HTML and CSS with no build step. GitHub Pages serves it straig
 
 Push to `main` and GitHub Pages republishes the site within a minute or two.
 
+When you change `assets/css/style.css`, also bump the `?v=` value on its `<link>` in `index.html`.
+Otherwise browsers may keep using a cached copy of the old stylesheet for up to 10 minutes.
+
 Live site: https://ecoaire-leibniz.github.io · Organization: https://github.com/EcoAIRE-Leibniz
