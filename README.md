@@ -11,6 +11,7 @@ EcoAIRE is a Leibniz Collaborative Excellence project (Leibniz Competition 2027,
 index.html            Home
 team.html             Team
 news.html             News
+resources.html        Resources
 contact.html          Contact
 assets/css/style.css  styles shared by all pages
 assets/js/site.js     mobile menu
@@ -19,7 +20,7 @@ assets/img/           banner, favicon
 ```
 
 The site is plain HTML and CSS with no build step. GitHub Pages serves it straight from the `main` branch.
-Each page carries its own copy of the header (menu) and footer: if you change one, change all four.
+Each page carries its own copy of the header (menu) and footer: if you change one, change all five.
 
 ## Editing
 

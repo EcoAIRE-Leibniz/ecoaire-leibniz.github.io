@@ -295,10 +295,20 @@ p { margin: 0 0 1em; }
 .qa .q { display: block; font-family: var(--serif); font-style: italic; font-size: 1.02rem; color: var(--blue-dark); margin-bottom: 4px; }
 .qa p { margin: 0; font-size: .92rem; }
 .qa--placeholder p { color: var(--muted); font-style: italic; }
-/* PI cards: keep the question box at the bottom so the three line up */
-.member.pi { display: flex; flex-direction: column; }
-.member.pi .qa { margin-top: auto; }
-.member.pi .tags { margin-bottom: 18px; }
+/* PI cards: objective quote and favorite question, right under the name */
+.objective {
+  margin: 4px 0 16px; padding: 4px 0 4px 16px; text-align: left;
+  border-left: 3px solid var(--gold);
+}
+.objective p { margin: 0; font-family: var(--serif); font-style: italic; font-size: 1.05rem; line-height: 1.5; color: var(--blue-dark); }
+.objective p::before { content: "C"; } .objective p::after { content: "D"; }
+.fun-q { margin: 0 0 18px; padding: 12px 16px; text-align: left; background: var(--paper); border-radius: 8px; }
+.fun-q .label { display: block; font-size: .7rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--green); margin-bottom: 4px; }
+.fun-q .q { margin: 0; font-family: var(--serif); font-style: italic; font-size: 1rem; color: var(--ink); text-align: left; }
+.fun-q cite { display: block; margin-top: 4px; font-size: .82rem; font-style: normal; color: var(--muted); }
+.fun-q cite::before { content: "4 a0"; }
+.is-placeholder p, .is-placeholder .q { color: var(--muted) !important; }
+.objective.is-placeholder p::before, .objective.is-placeholder p::after { content: none; }
 
 .member.vacancy { background: #fdfcf9; border-style: dashed; border-color: #ddd3bd; box-shadow: none; }
 .member.vacancy .portrait { box-shadow: 0 0 0 1px #e6dcc4; background: #f4f0e6; }
@@ -313,6 +323,16 @@ p { margin: 0 0 1em; }
   .pi-divider { display: none; }
   .inst-head .full { min-height: 0; }
 }
+
+/* Resources */
+.resource { display: flex; flex-direction: column; }
+.resource p { flex: 1; }
+.resource .text-link { margin-top: 4px; }
+.status, .kind { align-self: flex-start; font-size: .72rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 12px; }
+.kind { color: var(--green); }
+.status { padding: 3px 10px; border-radius: 999px; letter-spacing: .08em; }
+.status.available { background: var(--green-soft); color: var(--green); }
+.status.soon { background: #f3eedf; color: #8a7a52; }
 
 /* Contact */
 .contact-card dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 10px 20px; }
