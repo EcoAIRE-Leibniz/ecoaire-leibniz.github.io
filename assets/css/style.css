@@ -268,6 +268,14 @@ p { margin: 0 0 1em; }
 .inst-head .abbr { font-family: var(--serif); font-size: 2.2rem; font-weight: 600; color: var(--blue-dark); line-height: 1.1; }
 .inst-head .full { font-size: .92rem; color: var(--ink-soft); margin-top: 6px; min-height: 2.9em; }
 .inst-head .city { font-size: .75rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--green); margin-top: 4px; }
+/* Institute brand colors (taken from each institute's website) */
+.inst-tib  { --brand: #ae1313; }   /* TIB red */
+.inst-igb  { --brand: #006eb7; }   /* IGB blue */
+.inst-dfki { --brand: #1d3a8f; }   /* DFKI blue */
+.inst-head .abbr { color: var(--brand, var(--blue-dark)); }
+.inst-head::after { height: 3px; border-radius: 2px; background: var(--brand, var(--gold)); opacity: 1; }
+.inst-col > .member { border-top: 3px solid var(--brand, var(--line)); }
+.inst-col > .member.vacancy { border-top-style: solid; }
 
 .member {
   background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
