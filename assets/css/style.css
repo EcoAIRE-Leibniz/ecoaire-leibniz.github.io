@@ -64,6 +64,15 @@ p { margin: 0 0 1em; }
 .nav a:hover { color: var(--green); }
 .nav-toggle { display: none; background: none; border: 0; padding: 8px; cursor: pointer; color: var(--ink); }
 
+/* Banner (image only, no text on top) */
+.banner { background: #e9e4d6; line-height: 0; }
+.banner img {
+  width: 100%;
+  height: clamp(240px, 40vw, 560px);
+  object-fit: cover;
+  object-position: 50% 40%;
+}
+
 /* Hero */
 .hero {
   position: relative;
@@ -72,7 +81,7 @@ p { margin: 0 0 1em; }
     radial-gradient(1200px 500px at 85% -10%, rgba(46,125,91,.55), transparent 60%),
     radial-gradient(900px 500px at 0% 110%, rgba(107,127,74,.45), transparent 60%),
     linear-gradient(135deg, var(--blue-dark), var(--blue));
-  padding: 110px 0 96px;
+  padding: 64px 0 96px;
   overflow: hidden;
 }
 .hero::after {
