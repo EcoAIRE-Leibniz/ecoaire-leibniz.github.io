@@ -15,13 +15,13 @@ resources.html        Resources
 contact.html          Contact (with the contact form)
 privacy.html          Privacy policy (linked in the footer)
 assets/css/style.css  styles shared by all pages
-assets/js/site.js     mobile menu
+assets/js/site.js     mobile menu, contact form
 assets/img/           banner, favicon
 .nojekyll             serve files as-is (no Jekyll build)
 ```
 
 The site is plain HTML and CSS with no build step. GitHub Pages serves it straight from the `main` branch.
-Each page carries its own copy of the header (menu) and footer: if you change one, change all five.
+Each page carries its own copy of the header (menu) and footer: if you change one, change all six.
 
 ## Editing
 
