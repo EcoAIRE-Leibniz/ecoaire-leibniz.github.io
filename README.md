@@ -8,23 +8,30 @@ EcoAIRE is a Leibniz Collaborative Excellence project (Leibniz Competition 2027,
 ## Structure
 
 ```
-index.html            single-page site
-assets/css/style.css  styles
-assets/img/           figures and favicon
+index.html            Home
+team.html             Team
+news.html             News
+contact.html          Contact
+assets/css/style.css  styles shared by all pages
+assets/js/site.js     mobile menu
+assets/img/           banner, favicon
 .nojekyll             serve files as-is (no Jekyll build)
 ```
 
 The site is plain HTML and CSS with no build step. GitHub Pages serves it straight from the `main` branch.
+Each page carries its own copy of the header (menu) and footer: if you change one, change all four.
 
 ## Editing
 
-- **News:** add a `<div class="news-item">` block in the `#news` section of `index.html`.
-- **Team:** edit the `#team` section.
+- **News:** in `news.html`, copy an `<article class="news-card">` block, paste it at the top of the list and edit it.
+  To show it on the home page too, update the "Latest from the project" block in `index.html`.
+- **Team:** edit `team.html`.
+- **Add a page:** copy `contact.html`, change its content, and add a link to it in the menu of every page.
 - **Preview locally:** open `index.html` in a browser, or run `python -m http.server` in this folder and go to http://localhost:8000.
 
 Push to `main` and GitHub Pages republishes the site within a minute or two.
 
-When you change `assets/css/style.css`, also bump the `?v=` value on its `<link>` in `index.html`.
+When you change `assets/css/style.css`, also bump the `?v=` value on its `<link>` in every page.
 Otherwise browsers may keep using a cached copy of the old stylesheet for up to 10 minutes.
 
 Live site: https://ecoaire-leibniz.github.io · Organization: https://github.com/EcoAIRE-Leibniz
