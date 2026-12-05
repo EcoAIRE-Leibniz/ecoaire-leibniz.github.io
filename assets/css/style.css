@@ -236,6 +236,8 @@ p { margin: 0 0 1em; }
 }
 .person-card .role { font-size: .8rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--green); margin-bottom: 4px; }
 .person-card .inst { font-size: .92rem; color: var(--muted); margin-bottom: 14px; }
+.person-card .inst a { color: inherit; text-decoration-color: rgba(194,164,106,.7); }
+.person-card .inst a:hover { color: var(--green); }
 .person-card p { font-size: .97rem; text-align: left; }
 
 .advisor { padding: 22px 24px; }
