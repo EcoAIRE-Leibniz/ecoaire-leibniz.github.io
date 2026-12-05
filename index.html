@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EcoAIRE – AI-assisted hypothesis assessment in invasion biology and freshwater restoration</title>
+  <meta name="description" content="EcoAIRE develops human-in-the-loop, agentic AI workflows that turn fragmented ecological literature into a FAIR, domain expert-grounded benchmark for hypothesis assessment in invasion biology and freshwater ecosystem restoration.">
+  <meta property="og:title" content="EcoAIRE – AI-assisted hypothesis assessment in ecology">
+  <meta property="og:description" content="A Leibniz Collaborative Excellence project of TIB, IGB and DFKI (2027–2029).">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/ecoaire-overview.webp">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="#top" aria-label="EcoAIRE home">
+      <img src="assets/img/favicon.svg" alt="" width="30" height="30">
+      <span>Eco<b>AIRE</b></span>
+    </a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <nav class="nav" id="nav">
+      <a href="#about">About</a>
+      <a href="#approach">Approach</a>
+      <a href="#work-packages">Work packages</a>
+      <a href="#timeline">Timeline</a>
+      <a href="#team">Team</a>
+      <a href="#news">News</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <span class="eyebrow" style="color:#9fe0bf">Leibniz Collaborative Excellence · 2027–2029</span>
+      <h1>Eco<b>AIRE</b></h1>
+      <p class="subtitle">AI-assisted hypothesis assessment in invasion biology and the restoration of freshwater ecosystems under fragmented and heterogeneous ecological evidence.</p>
+      <div class="badges">
+        <span class="badge">Invasion ecology</span>
+        <span class="badge">Freshwater restoration</span>
+        <span class="badge">Scientific information extraction</span>
+        <span class="badge">Causal modelling</span>
+        <span class="badge">Agentic AI</span>
+      </div>
+      <a class="btn btn-primary" href="#about">Learn more</a>
+      <a class="btn btn-ghost" href="https://github.com/EcoAIRE">GitHub</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container">
+      <span class="eyebrow">About the project</span>
+      <h2>Turning fragmented research into actionable, evidence-based knowledge</h2>
+      <p class="lead">EcoAIRE develops trustworthy, human-in-the-loop AI to analyse studies on biological invasions and freshwater restoration, showing how hypotheses are tested, what evidence supports them, and where uncertainty remains.</p>
+
+      <div class="grid grid-2" style="margin-top:36px">
+        <div>
+          <p>Ecological hypothesis assessment is held back by fragmented and heterogeneous evidence spread across publications, supplementary materials and diverse study designs. Manual systematic reviews and meta-analyses are hard to scale or update with new evidence, and give limited support for designing follow-up studies.</p>
+          <p>EcoAIRE addresses this with <strong>AI-assisted, agentic workflows</strong> that mine ecological literature and structure it into a <strong>machine-actionable benchmark for hypothesis assessment</strong>. The work builds on TIB's scientific knowledge infrastructures, including the <a href="https://aissistant.tib.eu/">TIB AIssistant</a>, the <a href="https://orkg.org/">Open Research Knowledge Graph</a> and <a href="https://ask.orkg.org/">ORKG ASK</a>.</p>
+        </div>
+        <div>
+          <p>A multimodal NLP pipeline processes text, tables and supplementary data and populates a unified schema linking hypotheses to study designs, outcomes and context variables. The schema captures presumed causal relationships between variables, with effect sizes and uncertainty, so that support for a hypothesis can be compared across systems and methods.</p>
+          <p>Case studies include the <strong>enemy release hypothesis</strong> and <strong>restoration strategies for submerged aquatic vegetation</strong>. Evaluation metrics and LLM-as-a-judge frameworks test reliability against expert judgement, and help decide when AI can support "modest generalisations" with explicit limits of applicability.</p>
+        </div>
+      </div>
+
+      <div class="grid grid-4" style="margin-top:40px">
+        <div class="card stat"><div class="num">3</div><div class="label">Partner institutions: TIB, IGB, DFKI</div></div>
+        <div class="card stat"><div class="num">5</div><div class="label">Work packages over 3 years</div></div>
+        <div class="card stat"><div class="num">≥2,000</div><div class="label">Validated hypothesis-assessment records (benchmark v1)</div></div>
+        <div class="card stat"><div class="num">50–150</div><div class="label">Normalised hypotheses in a shared taxonomy</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Research questions -->
+  <section class="section alt" id="questions">
+    <div class="container">
+      <span class="eyebrow">Research questions</span>
+      <h2>What EcoAIRE sets out to answer</h2>
+      <div class="grid grid-2" style="margin-top:28px">
+        <div class="card rq"><div class="tag">RQ1</div><p>How can hypothesis-assessment knowledge in ecological literature be systematically identified, extracted and formalised into structured representations?</p></div>
+        <div class="card rq"><div class="tag">RQ2</div><p>Which variables, contextual factors (e.g. temporal dynamics, environmental conditions) and uncertainty signals define how hypotheses are operationalised in invasion biology and restoration ecology?</p></div>
+        <div class="card rq"><div class="tag">RQ3</div><p>To what extent can AI systems reproduce the structure and outcomes of empirical hypothesis-assessment workflows, including evidence synthesis and validation logic?</p></div>
+        <div class="card rq"><div class="tag">RQ4</div><p>How can such benchmarks be extended with causal and simulation-based components to support feasibility-aware and reproducible AI-driven scientific reasoning?</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Approach -->
+  <section class="section" id="approach">
+    <div class="container">
+      <span class="eyebrow">Approach</span>
+      <h2>A FAIR, expert-grounded hypothesis-assessment benchmark</h2>
+      <p class="lead">Rather than generating new hypotheses, EcoAIRE asks whether AI systems can reconstruct how published ecological hypotheses are operationalised through variables, evidence and validation outcomes.</p>
+
+      <figure>
+        <img src="assets/img/ecoaire-overview.webp" width="2048" height="683" alt="EcoAIRE overview: fragmented ecological evidence flows through WP1 corpus building, WP2 benchmark construction, WP3 causal enrichment, WP4 expert-driven evaluation and WP5 community adoption into the EcoAIRE FAIR Hypothesis-Assessment Benchmark covering hypotheses, variables, context, evidence, uncertainty and provenance.">
+        <figcaption>Figure 1. EcoAIRE at a glance: from fragmented ecological evidence to a FAIR hypothesis-assessment benchmark.</figcaption>
+      </figure>
+
+      <div class="grid grid-2" style="margin-top:48px; align-items:start">
+        <div>
+          <h3>Retrieval-augmented, schema-guided, provenance-preserving</h3>
+          <p>Relevant publications are gathered through scholarly retrieval and passage-level triage over large literature corpora, keeping document- and passage-level provenance throughout. Each benchmark instance is a <em>publication–hypothesis assessment record</em> linking a normalised hypothesis to its variables, study context, evidence, uncertainty markers and reported outcome.</p>
+          <p>Schemas are induced iteratively with domain experts, because ecological evidence depends strongly on context. Candidate records are refined through self-correction and multi-agent adjudication, with experts in the loop to resolve hard cases and keep the ecology right.</p>
+          <h3 style="margin-top:1.4em">Design principles</h3>
+          <ul>
+            <li>Computational extraction combined with empirical validation signals</li>
+            <li>Iterative feedback loops between AI outputs and domain experts</li>
+            <li>Feasibility-centred metrics, including reproducibility and validation success</li>
+            <li>Close collaboration between AI researchers and ecologists</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Example benchmark instance <span style="color:var(--muted);font-weight:400">(illustrative)</span></h3>
+          <table class="instance">
+            <tr><th>Hypothesis</th><td>Enemy release hypothesis</td></tr>
+            <tr><th>Context</th><td>Freshwater ecosystems, temperate regions</td></tr>
+            <tr><th>Variables</th><td>Independent: presence of natural predators<br>Dependent: invasive species abundance</td></tr>
+            <tr><th>Study design</th><td>Observational field study</td></tr>
+            <tr><th>Evidence</th><td>Reduced predation rates observed in invaded habitats</td></tr>
+            <tr><th>Outcome</th><td>Partial support</td></tr>
+            <tr><th>Uncertainty</th><td>Moderate (limited temporal coverage)</td></tr>
+            <tr><th>Source</th><td>DOI + passage reference</td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work packages -->
+  <section class="section alt" id="work-packages">
+    <div class="container">
+      <span class="eyebrow">Work programme</span>
+      <h2>Five work packages</h2>
+      <p class="lead">Phase 1 (years 1–2) builds the corpus and benchmark. Phase 2 (years 2–3) adds causal enrichment and evaluation. Dissemination and community engagement run throughout.</p>
+
+      <div class="grid grid-3" style="margin-top:32px">
+        <div class="card wp wp1">
+          <div class="lead-inst">WP1 · Lead: TIB</div>
+          <h3>Publication corpus &amp; AI infrastructure</h3>
+          <p>A provenance-aware corpus of hypothesis-assessment studies, with retrieval, filtering, OCR/parsing and storage infrastructure.</p>
+          <ul>
+            <li>T1.1 Candidate retrieval over ORKG ASK, Semantic Scholar, Web of Science, Scopus</li>
+            <li>T1.2 Full-text filtering, passage detection, provenance capture</li>
+            <li>T1.3 Corpus infrastructure and pilot expert-review demonstrator</li>
+          </ul>
+        </div>
+        <div class="card wp wp2">
+          <div class="lead-inst">WP2 · Lead: TIB</div>
+          <h3>LLM-based hypothesis benchmark</h3>
+          <p>A scalable, human-in-the-loop pipeline that turns the corpus into a structured, machine-actionable benchmark.</p>
+          <ul>
+            <li>T2.1 Hypothesis identification, normalisation and taxonomy</li>
+            <li>T2.2 Iterative, agentic schema induction (schema-miner)</li>
+            <li>T2.3 Structured extraction with multi-agent refinement</li>
+          </ul>
+        </div>
+        <div class="card wp wp3">
+          <div class="lead-inst">WP3 · Lead: DFKI</div>
+          <h3>Causal assessment &amp; LLM-elicited priors</h3>
+          <p>LLM-assisted identification of causal roles, assumptions and dependencies in ecological hypotheses.</p>
+          <ul>
+            <li>T3.1 Causal roles, assumptions and limits of generalisation (partial causal graphs)</li>
+            <li>T3.2 Designing priors for future data collection and experiments</li>
+          </ul>
+        </div>
+        <div class="card wp wp4">
+          <div class="lead-inst">WP4 · Lead: IGB</div>
+          <h3>Expert- and AI-driven evaluation</h3>
+          <p>A multi-level evaluation framework and context-aware causal mechanism statements with explicit validity ranges.</p>
+          <ul>
+            <li>T4.1 Schema-, extraction-, benchmark- and task-level evaluation</li>
+            <li>T4.2 Accuracy and reproducibility of causal representations</li>
+            <li>T4.3 Evidence-based, context-aware causal mechanism statements</li>
+          </ul>
+        </div>
+        <div class="card wp wp5">
+          <div class="lead-inst">WP5 · All partners</div>
+          <h3>Management, dissemination &amp; community</h3>
+          <p>Project coordination, open release of the benchmark and community uptake.</p>
+          <ul>
+            <li>T5.1 Publications in AI/NLP, digital library and ecology venues</li>
+            <li>T5.2 Benchmark release (e.g. Hugging Face, MLCommons) with leaderboards</li>
+            <li>T5.3 Workshops and a shared task or hackathon</li>
+          </ul>
+        </div>
+        <div class="card" style="display:flex;flex-direction:column;justify-content:center">
+          <h3>Four evaluation levels</h3>
+          <div class="pill-row">
+            <span class="pill">Schema expressiveness</span>
+            <span class="pill">Extraction accuracy</span>
+            <span class="pill">Benchmark quality &amp; reproducibility</span>
+            <span class="pill">Task-level AI performance</span>
+          </div>
+        </div>
+      </div>
+
+      <figure>
+        <img src="assets/img/ecoaire-workflow.webp" width="1536" height="931" loading="lazy" alt="Detailed EcoAIRE workflow showing inputs from fragmented ecological literature in invasion biology and freshwater restoration, the activities of WP1 to WP5, the EcoAIRE FAIR Hypothesis-Assessment Benchmark and the expected impact.">
+        <figcaption>Figure 2. Detailed EcoAIRE workflow across all work packages.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section class="section" id="timeline">
+    <div class="container">
+      <span class="eyebrow">Timeline</span>
+      <h2>Milestones 2027–2029</h2>
+
+      <div class="gantt-wrap">
+        <table class="gantt">
+          <thead>
+            <tr><th rowspan="2" style="text-align:left;padding-left:12px">Work package</th><th colspan="4">Year 1 · 2027</th><th colspan="4">Year 2 · 2028</th><th colspan="4">Year 3 · 2029</th></tr>
+            <tr><th>Q1</th><th>Q2</th><th>Q3</th><th>Q4</th><th>Q1</th><th>Q2</th><th>Q3</th><th>Q4</th><th>Q1</th><th>Q2</th><th>Q3</th><th>Q4</th></tr>
+          </thead>
+          <tbody>
+            <tr class="r1"><td class="wp-name">WP1 Corpus &amp; infrastructure</td><td class="on"></td><td class="ms">M1.1</td><td></td><td></td><td class="ms">M1.2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+            <tr class="r2"><td class="wp-name">WP2 LLM-based extraction</td><td></td><td></td><td class="on"></td><td class="on"></td><td></td><td class="ms">M2.1</td><td class="on"></td><td class="on"></td><td></td><td></td><td class="ms">M2.2</td><td></td></tr>
+            <tr class="r3"><td class="wp-name">WP3 Causality workflows</td><td></td><td></td><td></td><td class="on"></td><td class="on"></td><td class="on"></td><td class="ms">M3.1</td><td class="on"></td><td class="ms">M3.2</td><td class="on"></td><td></td><td></td></tr>
+            <tr class="r4"><td class="wp-name">WP4 AI &amp; expert evaluation</td><td></td><td class="on"></td><td class="on"></td><td class="ms">M4.1</td><td class="on"></td><td class="on"></td><td class="on"></td><td class="on"></td><td class="on"></td><td class="ms">M4.2</td><td></td><td></td></tr>
+            <tr class="r5"><td class="wp-name">WP5 Dissemination</td><td></td><td></td><td></td><td class="on"></td><td></td><td></td><td class="on"></td><td class="ms">M5.1</td><td></td><td></td><td class="on"></td><td class="ms">M5.2</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid grid-2 milestones">
+        <ul>
+          <li><b>M1.1</b> (Y1 Q2): candidate corpus of 1,000–10,000 publications with passage-level hypothesis signals and provenance</li>
+          <li><b>M1.2</b> (Y2 Q1): curated high-precision corpus (&gt;80–90% relevance), expert-reviewed</li>
+          <li><b>M2.1</b> (Y2 Q2): stable hypothesis taxonomy (≈50–150 normalised hypotheses) mapped to publications</li>
+          <li><b>M2.2</b> (Y3 Q3): benchmark v1 with ≥2,000 validated hypothesis-assessment records and human–AI interaction traces</li>
+          <li><b>M3.1</b> (Y2 Q3): causal representations integrated into ≥1,000 benchmark records</li>
+        </ul>
+        <ul>
+          <li><b>M3.2</b> (Y3 Q1): prototype study-design workflow demonstrated on 3–5 use cases</li>
+          <li><b>M4.1</b> (Y1 Q4): multi-level evaluation framework tested on ≥300 records</li>
+          <li><b>M4.2</b> (Y3 Q2): evaluation applied to ≥3 representative AI architectures (e.g. RAG, debate workflows)</li>
+          <li><b>M5.1</b> (Y2 Q4): internal project workshop; first publications; benchmark v1 public</li>
+          <li><b>M5.2</b> (Y3 Q4): international expert workshop; shared task or hackathon; community release</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team -->
+  <section class="section alt" id="team">
+    <div class="container">
+      <span class="eyebrow">Team</span>
+      <h2>Project leaders</h2>
+      <div class="grid grid-3" style="margin-top:28px">
+        <div class="card person">
+          <div class="avatar">JD</div>
+          <div>
+            <h3>Dr. Jennifer D'Souza</h3>
+            <div class="role">Coordinator · TIB Leibniz Information Centre for Science and Technology</div>
+            <p>Leads the NLP for Scientific Information group at TIB, developing neuro-symbolic AI methods that turn scientific literature into structured, machine-actionable knowledge graphs.</p>
+          </div>
+        </div>
+        <div class="card person">
+          <div class="avatar">JJ</div>
+          <div>
+            <h3>Prof. Dr. Jonathan Jeschke</h3>
+            <div class="role">Leibniz Institute of Freshwater Ecology and Inland Fisheries (IGB)</div>
+            <p>Leads the Ecological Novelty group at IGB and is Professor at Freie Universität Berlin. Co-founder of the <a href="https://www.hi-knowledge.org">Hi Knowledge</a> initiative on research synthesis.</p>
+          </div>
+        </div>
+        <div class="card person">
+          <div class="avatar">JW</div>
+          <div>
+            <h3>Dr. Jonas Wahl</h3>
+            <div class="role">German Research Center for Artificial Intelligence (DFKI)</div>
+            <p>Leads the Causal Models and Representations group in DFKI's Neuro-Mechanistic Modeling department, working on causal learning from observational and experimental data.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-2" style="margin-top:48px; align-items:start">
+        <div>
+          <h2 style="font-size:1.5rem">Partner institutions</h2>
+          <ul class="inst-list">
+            <li><a href="https://www.tib.eu/">TIB – Leibniz Information Centre for Science and Technology</a><span class="aff">Hannover · Applicant and coordinator · Scientific information extraction, knowledge graphs, FAIR infrastructures</span></li>
+            <li><a href="https://www.igb-berlin.de/">Leibniz Institute of Freshwater Ecology and Inland Fisheries (IGB)</a><span class="aff">Berlin · Ecological domain expertise, hypothesis theory, expert validation</span></li>
+            <li><a href="https://www.dfki.de/">German Research Center for Artificial Intelligence (DFKI)</a><span class="aff">Causal modelling, uncertainty analysis, evaluation methods</span></li>
+          </ul>
+          <h3 style="margin-top:1.6em">Embedded in</h3>
+          <div class="pill-row">
+            <a class="pill" href="https://www.nfdi4datascience.de/">NFDI4DataScience</a>
+            <a class="pill" href="https://www.nfdi4biodiversity.org/">NFDI4Biodiversity</a>
+            <a class="pill" href="https://www.gbif.org/">GBIF</a>
+            <a class="pill" href="https://orkg.org/">ORKG</a>
+            <a class="pill" href="https://www.hi-knowledge.org">Hi Knowledge</a>
+          </div>
+        </div>
+        <div>
+          <h2 style="font-size:1.5rem">Advisory board</h2>
+          <ul class="inst-list">
+            <li>Prof. Dr. Sören Auer<span class="aff">TIB &amp; Leibniz University Hannover · knowledge graphs, scholarly infrastructures</span></li>
+            <li>Prof. Dr. Sonja Schimmler<span class="aff">NFDI4DataScience</span></li>
+            <li>Prof. Dr. Frank Oliver Glöckner<span class="aff">NFDI4Biodiversity</span></li>
+            <li>Dr. Zachary M. Laubach<span class="aff">University of Colorado Boulder · behavioural ecology, causal inference</span></li>
+            <li>Prof. Dr. Birgitta König-Ries<span class="aff">Friedrich Schiller University Jena · semantic web, research data management</span></li>
+            <li>Dr. Tim Alamenciak<span class="aff">University of Waterloo · restoration ecology, AI-assisted evidence synthesis</span></li>
+            <li>Dr. Robert Frühstückl<span class="aff">Johannes Kepler University Linz · philosophy of ecology, context dependence</span></li>
+            <li>Dr. Urmi Ninad<span class="aff">University of Potsdam · causal inference in Earth sciences</span></li>
+            <li>Dr. Anne Dippel<span class="aff">Friedrich Schiller University Jena · cultural anthropology, science &amp; technology studies</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News & outputs -->
+  <section class="section" id="news">
+    <div class="container">
+      <div class="grid grid-2" style="align-items:start">
+        <div>
+          <span class="eyebrow">News</span>
+          <h2>Latest updates</h2>
+          <div class="news-item">
+            <time datetime="2026-12">December 2026</time>
+            <div>EcoAIRE has been selected for funding in the Leibniz Competition 2027 (Leibniz Collaborative Excellence). The project website and GitHub organisation are now online.</div>
+          </div>
+          <div class="news-item">
+            <time>Coming soon</time>
+            <div>Open positions: two PhD researchers (TIB, DFKI), one postdoctoral researcher (IGB) and a student assistant (TIB).</div>
+          </div>
+        </div>
+        <div>
+          <span class="eyebrow">Outputs</span>
+          <h2>Open science</h2>
+          <p>EcoAIRE follows FAIR and open science principles and the Leibniz Open Science policy. Data, code and preprints will be published in established repositories such as GitHub, Zenodo and the ORKG, and the benchmark will be released on community platforms such as Hugging Face.</p>
+          <div class="pill-row">
+            <a class="pill" href="https://github.com/EcoAIRE">Code on GitHub</a>
+            <span class="pill" style="opacity:.6">Benchmark (coming soon)</span>
+            <span class="pill" style="opacity:.6">Publications (coming soon)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section alt" id="contact">
+    <div class="container">
+      <span class="eyebrow">Contact</span>
+      <h2>Get in touch</h2>
+      <p class="lead">For questions about EcoAIRE, collaboration or open positions, contact the project coordinator.</p>
+      <p><strong>Dr. Jennifer D'Souza</strong><br>TIB – Leibniz Information Centre for Science and Technology, Hannover<br><a href="mailto:jennifer.dsouza@tib.eu">jennifer.dsouza@tib.eu</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container cols">
+    <div>
+      <strong style="color:#fff">EcoAIRE</strong> · Project no. K792/2026<br>
+      Funded by the Leibniz Association within the Leibniz Competition 2027 (Leibniz Collaborative Excellence).
+    </div>
+    <div>
+      <a href="https://github.com/EcoAIRE">GitHub</a> · <a href="#top">Back to top</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const t = document.querySelector('.nav-toggle');
+  const n = document.getElementById('nav');
+  t.addEventListener('click', () => {
+    const open = n.classList.toggle('open');
+    t.setAttribute('aria-expanded', open);
+  });
+  n.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    n.classList.remove('open'); t.setAttribute('aria-expanded', 'false');
+  }));
+</script>
+</body>
+</html>
