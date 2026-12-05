@@ -12,3 +12,42 @@
     toggle.setAttribute('aria-expanded', 'false');
   }));
 })();
+
+// Contact form (Web3Forms): send in the background and show the result in place
+(function () {
+  const form = document.getElementById('contact-form');
+  if (!form) return;
+  const status = form.querySelector('.form-status');
+  const button = form.querySelector('button[type="submit"]');
+  const say = (text, kind) => { status.textContent = text; status.className = 'form-status ' + (kind || ''); };
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (form.access_key.value.startsWith('YOUR-')) {
+      say('The form is not active yet. Please email ecoaire-leibniz@googlegroups.com instead.', 'error');
+      return;
+    }
+    const data = Object.fromEntries(new FormData(form));
+    data.subject = '[EcoAIRE website] ' + data.subject;
+    button.disabled = true;
+    say('Sending…');
+    try {
+      const res = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify(data)
+      });
+      const json = await res.json();
+      if (json.success) {
+        form.reset();
+        say('Thank you! Your message has been sent. We will get back to you soon.', 'ok');
+      } else {
+        say('Sorry, the message could not be sent (' + (json.message || res.status) + '). Please email ecoaire-leibniz@googlegroups.com instead.', 'error');
+      }
+    } catch (err) {
+      say('Sorry, the message could not be sent. Please email ecoaire-leibniz@googlegroups.com instead.', 'error');
+    } finally {
+      button.disabled = false;
+    }
+  });
+})();

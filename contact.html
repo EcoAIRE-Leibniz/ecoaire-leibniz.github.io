@@ -8,7 +8,7 @@
   <meta property="og:title" content="Contact – EcoAIRE">
   <meta property="og:image" content="https://ecoaire-leibniz.github.io/assets/img/banner-panorama.webp">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/css/style.css?v=2026-12-05j">
+  <link rel="stylesheet" href="assets/css/style.css?v=2026-12-05l">
 </head>
 <body>
 
@@ -43,7 +43,32 @@
 
   <section class="section">
     <div class="container">
-      <div class="grid grid-2" style="align-items:start">
+      <div class="contact-layout">
+
+        <!-- Contact form. Messages are sent by Web3Forms (https://web3forms.com) to ecoaire-leibniz@googlegroups.com.
+             The access key below belongs to that address; it is meant to be public. -->
+        <div class="card form-card">
+          <span class="eyebrow">Write to us</span>
+          <h3>Send us a message</h3>
+          <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="YOUR-WEB3FORMS-ACCESS-KEY">
+            <input type="hidden" name="from_name" value="EcoAIRE website">
+            <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <div class="field-row">
+              <label>Name<input type="text" name="name" required autocomplete="name"></label>
+              <label>Email<input type="email" name="email" required autocomplete="email"></label>
+            </div>
+            <label>Subject<input type="text" name="subject" required></label>
+            <label>Message<textarea name="message" rows="6" required></textarea></label>
+            <label class="consent"><input type="checkbox" name="consent" value="yes" required>
+              <span>I agree that my name, email address and message are sent to the EcoAIRE project team so they can reply to me. See the <a href="privacy.html">privacy policy</a>.</span></label>
+            <button class="btn btn-primary" type="submit">Send message</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+          <p class="privacy-note">Your message is delivered through <a href="https://web3forms.com/privacy">Web3Forms</a> to the project's mailing list on <a href="https://policies.google.com/privacy">Google Groups</a>, where the EcoAIRE team reads it. We use your details only to answer your message (<a href="privacy.html">privacy policy</a>). Prefer email? Write to <a href="mailto:ecoaire-leibniz@googlegroups.com">ecoaire-leibniz@googlegroups.com</a>.</p>
+        </div>
+
+        <div class="contact-side">
         <div class="card contact-card">
           <span class="eyebrow">Project lead</span>
           <h3>Prof. Dr. Jennifer D'Souza</h3>
@@ -65,6 +90,7 @@
             <li><a href="https://www.dfki.de/">DFKI</a><span>German Research Center for Artificial Intelligence</span></li>
           </ul>
         </div>
+        </div>
       </div>
     </div>
   </section>
@@ -78,11 +104,11 @@
       Funded by the <a href="https://ror.org/01n6r0e97">Leibniz Association</a>, Leibniz Collaborative Excellence Programme, Project number K792/2026.
     </div>
     <div>
-      <a href="https://github.com/EcoAIRE-Leibniz">GitHub</a> · <a href="#top">Back to top</a>
+      <a href="privacy.html">Privacy</a> · <a href="https://github.com/EcoAIRE-Leibniz">GitHub</a> · <a href="#top">Back to top</a>
     </div>
   </div>
 </footer>
 
-<script src="assets/js/site.js"></script>
+<script src="assets/js/site.js?v=2026-12-05l"></script>
 </body>
 </html>
