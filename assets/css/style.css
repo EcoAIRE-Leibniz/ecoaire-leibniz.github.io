@@ -65,12 +65,30 @@ p { margin: 0 0 1em; }
 .nav-toggle { display: none; background: none; border: 0; padding: 8px; cursor: pointer; color: var(--ink); }
 
 /* Banner (image only, no text on top) */
-.banner { background: #e9e4d6; line-height: 0; }
+.banner {
+  position: relative;
+  overflow: hidden;
+  line-height: 0;
+  background: #e9e4d6;
+  display: flex;
+  justify-content: center;
+}
+/* Soft, blurred copy of the picture fills the space beside it on wide screens */
+.banner::before {
+  content: "";
+  position: absolute;
+  inset: -40px;
+  background: url("../img/banner.webp") center / cover no-repeat;
+  filter: blur(28px) saturate(1.1);
+  opacity: .75;
+}
 .banner img {
-  width: 100%;
-  height: clamp(240px, 40vw, 560px);
-  object-fit: cover;
-  object-position: 50% 40%;
+  position: relative;
+  /* full picture, scaled to the viewport width but never taller than ~78% of the screen */
+  aspect-ratio: 478 / 358;
+  width: min(100%, calc(min(78vh, 760px) * 478 / 358));
+  height: auto;
+  box-shadow: 0 0 40px rgba(20, 33, 61, .18);
 }
 
 /* Hero */
