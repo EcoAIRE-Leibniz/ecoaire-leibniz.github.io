@@ -23,3 +23,5 @@ The site is plain HTML and CSS with no build step. GitHub Pages serves it straig
 - **Preview locally:** open `index.html` in a browser, or run `python -m http.server` in this folder and go to http://localhost:8000.
 
 Push to `main` and GitHub Pages republishes the site within a minute or two.
+
+Live site: https://ecoaire-leibniz.github.io · Organization: https://github.com/EcoAIRE-Leibniz
