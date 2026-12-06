@@ -147,6 +147,19 @@ p { margin: 0 0 1em; }
 .hero--page h1 { font-size: clamp(2.3rem, 4.6vw, 3.3rem); }
 .hero--page .subtitle { margin-bottom: 0; }
 
+/* Inner pages: a slim strip of the panorama, shown at native size (never upscaled); each page picks its own part */
+.banner-strip {
+  height: clamp(120px, 15vw, 210px);
+  background:
+    linear-gradient(to bottom, transparent 62%, var(--paper)),
+    url("../img/banner-panorama.webp") var(--focus, 50% 50%) / max(2000px, 100%) auto no-repeat,
+    var(--paper);
+}
+.banner-strip + .hero--page { padding-top: 56px; }
+@media (max-width: 760px) {
+  .banner-strip { background-size: auto, 1300px auto, auto; background-position: 0 0, var(--focus-sm, var(--focus, 50% 50%)), 0 0; }
+}
+
 /* Layout helpers */
 .grid { display: grid; gap: 28px; }
 .grid-2 { grid-template-columns: repeat(2, 1fr); }
