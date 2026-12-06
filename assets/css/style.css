@@ -580,3 +580,18 @@ p { margin: 0 0 1em; }
   .position span { text-align: left; }
   .card { padding: 24px; }
 }
+
+/* PI website link, pinned to the bottom of the card */
+.member.pi { display: flex; flex-direction: column; }
+.member-web {
+  margin-top: auto; align-self: center; display: inline-flex; align-items: center; gap: 8px;
+  margin-bottom: 0; padding: 8px 16px; border-radius: 999px; text-decoration: none;
+  font-size: .88rem; font-weight: 600; color: var(--brand, var(--blue-dark));
+  border: 1px solid color-mix(in srgb, var(--brand, var(--blue-dark)) 35%, transparent);
+  transition: background .15s ease, color .15s ease;
+}
+.member .tags + .member-web { margin-top: auto; }
+.member.pi .tags { margin-bottom: 20px; }
+.member-web svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.7; }
+.member-web::after { content: "\2197"; font-size: .85em; }
+.member-web:hover { background: var(--brand, var(--blue-dark)); color: #fff; }
