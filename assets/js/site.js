@@ -73,20 +73,24 @@
   });
 })();
 
-// Copy buttons (install commands on the Resources page)
-document.querySelectorAll('.copy[data-copy]').forEach((btn) => {
+// Copy buttons (install commands on Resources, color swatches on Brand assets)
+document.querySelectorAll('[data-copy]').forEach((btn) => {
+  const isSwatch = btn.classList.contains('swatch');
   btn.addEventListener('click', async () => {
-    try {
-      await navigator.clipboard.writeText(btn.dataset.copy);
-      btn.textContent = 'Copied';
-    } catch (e) {
-      // clipboard blocked: select the command so it can be copied by hand
-      const code = btn.parentElement.querySelector('code');
-      const range = document.createRange(); range.selectNodeContents(code);
-      const sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(range);
-      btn.textContent = 'Selected';
+    let ok = true;
+    try { await navigator.clipboard.writeText(btn.dataset.copy); } catch (e) { ok = false; }
+    if (!isSwatch) {
+      if (ok) {
+        btn.textContent = 'Copied';
+      } else {
+        // clipboard blocked: select the command so it can be copied by hand
+        const code = btn.parentElement.querySelector('code');
+        const range = document.createRange(); range.selectNodeContents(code);
+        const sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(range);
+        btn.textContent = 'Selected';
+      }
     }
     btn.classList.add('done');
-    setTimeout(() => { btn.textContent = 'Copy'; btn.classList.remove('done'); }, 1800);
+    setTimeout(() => { if (!isSwatch) btn.textContent = 'Copy'; btn.classList.remove('done'); }, 1800);
   });
 });
