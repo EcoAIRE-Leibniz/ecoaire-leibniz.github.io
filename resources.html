@@ -8,7 +8,7 @@
   <meta property="og:title" content="Resources – EcoAIRE">
   <meta property="og:image" content="https://ecoaire-leibniz.github.io/assets/img/banner-panorama.webp">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/css/style.css?v=2026-12-05m">
+  <link rel="stylesheet" href="assets/css/style.css?v=2026-12-06b">
 </head>
 <body>
 
@@ -71,50 +71,67 @@
     </div>
   </section>
 
-  <!-- Tools -->
+  <!-- Tools: cards fade in on scroll and react on hover (see "Tool cards" in style.css and site.js) -->
   <section class="section alt">
     <div class="container">
       <div class="section-head">
         <span class="eyebrow">Tools</span>
         <h2>Open-source tools we build on</h2>
         <span class="rule"></span>
+        <p class="lead">EcoAIRE does not start from scratch. It builds on open software and platforms developed by the partners and their communities.</p>
       </div>
-      <div class="grid grid-3">
-        <div class="card resource">
-          <span class="kind">Python library</span>
-          <h3>schema-miner</h3>
-          <p>A human-in-the-loop workflow for mining scientific schemas with large language models.</p>
-          <a class="text-link" href="https://github.com/sciknoworg/schema-miner" target="_blank" rel="noopener">GitHub</a>
+
+      <div class="tool-group">
+        <div class="tool-group-label"><span>Python libraries</span></div>
+        <div class="tool-grid tool-grid-3">
+          <a class="tool reveal" style="--i:0" href="https://github.com/sciknoworg/schema-miner" target="_blank" rel="noopener">
+            <span class="tool-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M4 9.5h16M9.5 9.5V20"/></svg></span>
+            <h3>schema-miner</h3>
+            <p>A human-in-the-loop workflow for mining scientific schemas with large language models.</p>
+            <span class="tool-link">github.com/sciknoworg</span>
+          </a>
+          <a class="tool reveal" style="--i:1" href="https://github.com/sciknoworg/OntoLearner" target="_blank" rel="noopener">
+            <span class="tool-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/><path d="M12 7v4M12 11H6v5M12 11h6v5"/></svg></span>
+            <h3>OntoLearner</h3>
+            <p>A modular library for ontology learning with large language models.</p>
+            <span class="tool-link">github.com/sciknoworg</span>
+          </a>
+          <a class="tool reveal" style="--i:2" href="https://github.com/sciknoworg/OntoAligner" target="_blank" rel="noopener">
+            <span class="tool-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="2"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="18" cy="18" r="2"/><path d="M8 6h8M8 18h8M7.4 7.6l9.2 8.8"/></svg></span>
+            <h3>OntoAligner</h3>
+            <p>A toolkit for aligning ontologies, for consistent terminology across sources.</p>
+            <span class="tool-link">github.com/sciknoworg</span>
+          </a>
         </div>
-        <div class="card resource">
-          <span class="kind">Python library</span>
-          <h3>OntoLearner</h3>
-          <p>A modular library for ontology learning with large language models.</p>
-          <a class="text-link" href="https://github.com/sciknoworg/OntoLearner" target="_blank" rel="noopener">GitHub</a>
-        </div>
-        <div class="card resource">
-          <span class="kind">Python library</span>
-          <h3>OntoAligner</h3>
-          <p>A toolkit for aligning ontologies, for consistent terminology across sources.</p>
-          <a class="text-link" href="https://github.com/sciknoworg/OntoAligner" target="_blank" rel="noopener">GitHub</a>
-        </div>
-        <div class="card resource">
-          <span class="kind">Platform</span>
-          <h3>Open Research Knowledge Graph</h3>
-          <p>Describes research contributions in a structured, machine-actionable way.</p>
-          <a class="text-link" href="https://orkg.org/" target="_blank" rel="noopener">orkg.org</a>
-        </div>
-        <div class="card resource">
-          <span class="kind">Platform</span>
-          <h3>ORKG ASK</h3>
-          <p>An AI-assisted search and question-answering system over millions of scholarly articles.</p>
-          <a class="text-link" href="https://ask.orkg.org/" target="_blank" rel="noopener">ask.orkg.org</a>
-        </div>
-        <div class="card resource">
-          <span class="kind">Platform</span>
-          <h3>TIB AIssistant</h3>
-          <p>An AI assistant that supports researchers across the research life cycle.</p>
-          <a class="text-link" href="https://aissistant.tib.eu/" target="_blank" rel="noopener">aissistant.tib.eu</a>
+      </div>
+
+      <div class="tool-group">
+        <div class="tool-group-label"><span>Platforms</span></div>
+        <div class="tool-grid tool-grid-4 platforms">
+          <a class="tool reveal" style="--i:0" href="https://orkg.org/" target="_blank" rel="noopener">
+            <span class="tool-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="2.5"/><circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="12" cy="20" r="2"/><path d="M6.6 7.3l3.5 3M17.4 7.3l-3.5 3M12 14.5V18"/></svg></span>
+            <h3>Open Research Knowledge Graph</h3>
+            <p>Describes research contributions in a structured, machine-actionable way.</p>
+            <span class="tool-link">orkg.org</span>
+          </a>
+          <a class="tool reveal" style="--i:1" href="https://ask.orkg.org/" target="_blank" rel="noopener">
+            <span class="tool-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9.5L5 20v-4H4z"/><path d="M10 9.2a2 2 0 1 1 2.8 1.8c-.5.3-.8.7-.8 1.3M12 14h.01"/></svg></span>
+            <h3>ORKG ASK</h3>
+            <p>AI-assisted search and question answering over millions of scholarly articles.</p>
+            <span class="tool-link">ask.orkg.org</span>
+          </a>
+          <a class="tool reveal" style="--i:2" href="https://aissistant.tib.eu/" target="_blank" rel="noopener">
+            <span class="tool-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3.5l1.9 5.1 5.1 1.9-5.1 1.9L11 17.5l-1.9-5.1L4 10.5l5.1-1.9z"/><path d="M18.5 15l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></svg></span>
+            <h3>TIB AIssistant</h3>
+            <p>An AI assistant that supports researchers across the research life cycle.</p>
+            <span class="tool-link">aissistant.tib.eu</span>
+          </a>
+          <a class="tool reveal" style="--i:3" href="https://www.hi-knowledge.org" target="_blank" rel="noopener">
+            <span class="tool-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.5 1.1 1.3 1.1 2.2h5c0-.9.4-1.7 1.1-2.2A6 6 0 0 0 12 3z"/></svg></span>
+            <h3>Hi Knowledge</h3>
+            <p>Open tools for mapping and synthesizing research knowledge, including networks of hypotheses in invasion biology.</p>
+            <span class="tool-link">hi-knowledge.org</span>
+          </a>
         </div>
       </div>
     </div>
@@ -128,12 +145,7 @@
         <h2>Related initiatives</h2>
         <span class="rule"></span>
       </div>
-      <div class="grid grid-4">
-        <div class="card resource">
-          <h3>Hi Knowledge</h3>
-          <p>Tools for structuring and synthesizing research knowledge, based at IGB.</p>
-          <a class="text-link" href="https://www.hi-knowledge.org" target="_blank" rel="noopener">hi-knowledge.org</a>
-        </div>
+      <div class="grid grid-3">
         <div class="card resource">
           <h3>NFDI4DataScience</h3>
           <p>National research data infrastructure for data science and AI.</p>
@@ -167,6 +179,6 @@
   </div>
 </footer>
 
-<script src="assets/js/site.js?v=2026-12-06a"></script>
+<script src="assets/js/site.js?v=2026-12-06b"></script>
 </body>
 </html>
