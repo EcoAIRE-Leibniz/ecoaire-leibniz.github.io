@@ -416,13 +416,16 @@ p { margin: 0 0 1em; }
 .tool:hover::after, .tool:focus-visible::after { transform: scaleX(1); }
 .tool:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
 
-.tool-icon {
-  width: 50px; height: 50px; border-radius: 13px; margin-bottom: 18px;
-  display: grid; place-items: center; background: var(--accent-soft); color: var(--accent);
-  transition: transform .5s cubic-bezier(.3,1.6,.5,1), background .3s, color .3s;
+.tool-logo {
+  display: grid; place-items: center; height: 104px; margin: -26px -24px 20px;
+  background: radial-gradient(120% 140% at 0% 0%, var(--accent-soft), #fff 70%);
+  border-bottom: 1px solid var(--line);
 }
-.tool-icon svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
-.tool:hover .tool-icon { transform: rotate(-8deg) scale(1.1); background: var(--accent); color: #fff; }
+.tool-logo img { width: auto; height: 60px; max-width: 78%; object-fit: contain; transition: transform .5s cubic-bezier(.3,1.6,.5,1); }
+.tool-logo img.wide { height: 44px; }
+.tool-logo img.wordmark { height: 20px; }
+.tool:hover .tool-logo img { transform: scale(1.08) rotate(-3deg); }
+.tool:hover .tool-logo img.wordmark { transform: scale(1.06); }
 .tool h3 { font-family: var(--serif); font-size: 1.22rem; font-weight: 600; color: var(--blue-dark); margin-bottom: .4em; }
 .tool p { font-size: .94rem; color: var(--ink-soft); margin-bottom: 18px; flex: 1; }
 .tool-link { display: flex; align-items: center; gap: 8px; font-size: .84rem; font-weight: 600; color: var(--accent); padding-top: 14px; border-top: 1px dashed var(--line); }
@@ -438,8 +441,8 @@ p { margin: 0 0 1em; }
 @media (max-width: 760px) { .tool-grid-3, .tool-grid-4 { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) {
   .js .reveal { opacity: 1; animation: none; }
-  .tool, .tool::after, .tool-icon, .tool-link::after { transition: none; }
-  .tool:hover, .tool:hover .tool-icon { transform: none; }
+  .tool, .tool::after, .tool-logo img, .tool-link::after { transition: none; }
+  .tool:hover, .tool:hover .tool-logo img { transform: none; }
 }
 
 /* Contact form */
