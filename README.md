@@ -17,7 +17,7 @@ privacy.html          Privacy policy (linked in the footer)
 brand.html            Brand assets: logo downloads and colors (linked in the footer)
 assets/css/style.css  styles shared by all pages
 assets/js/site.js     mobile menu, contact form
-assets/img/           banner, favicon, tool logos
+assets/img/           banner, site icons (from the logo emblem), tool logos
 assets/brand/         EcoAIRE logo files offered on brand.html
 .nojekyll             serve files as-is (no Jekyll build)
 ```
