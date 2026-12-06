@@ -28,7 +28,7 @@ Each page carries its own copy of the header (menu) and footer: if you change on
 - **News:** in `news.html`, copy an `<article class="news-card">` block, paste it at the top of the list and edit it.
   To show it on the home page too, update the "Latest from the project" block in `index.html`.
 - **Team:** edit `team.html`.
-- **Contact form:** sent by Web3Forms to ecoaire-leibniz@googlegroups.com. The access key is the hidden `access_key` field in `contact.html`; get a new one at https://web3forms.com with the group address. If you change how messages are handled, update `privacy.html`.
+- **Contact form:** sent by Web3Forms to ecoaire-leibniz [at] googlegroups.com. The access key is the hidden `access_key` field in `contact.html`; get a new one at https://web3forms.com with the group address. If you change how messages are handled, update `privacy.html`.
 - **Links:** give links to other websites `target="_blank" rel="noopener"` so they open in a new tab.
 - **Add a page:** copy `contact.html`, change its content, and add a link to it in the menu of every page.
 - **Preview locally:** open `index.html` in a browser, or run `python -m http.server` in this folder and go to http://localhost:8000.

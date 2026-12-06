@@ -24,7 +24,7 @@
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
     if (form.access_key.value.startsWith('YOUR-')) {
-      say('The form is not active yet. Please email ecoaire-leibniz@googlegroups.com instead.', 'error');
+      say('The form is not active yet. Please email ecoaire-leibniz [at] googlegroups.com instead.', 'error');
       return;
     }
     const data = Object.fromEntries(new FormData(form));
@@ -42,10 +42,10 @@
         form.reset();
         say('Thank you! Your message has been sent. We will get back to you soon.', 'ok');
       } else {
-        say('Sorry, the message could not be sent (' + (json.message || res.status) + '). Please email ecoaire-leibniz@googlegroups.com instead.', 'error');
+        say('Sorry, the message could not be sent (' + (json.message || res.status) + '). Please email ecoaire-leibniz [at] googlegroups.com instead.', 'error');
       }
     } catch (err) {
-      say('Sorry, the message could not be sent. Please email ecoaire-leibniz@googlegroups.com instead.', 'error');
+      say('Sorry, the message could not be sent. Please email ecoaire-leibniz [at] googlegroups.com instead.', 'error');
     } finally {
       button.disabled = false;
     }
