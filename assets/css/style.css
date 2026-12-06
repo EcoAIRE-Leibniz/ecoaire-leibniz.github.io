@@ -513,6 +513,14 @@ p { margin: 0 0 1em; }
 @media (max-width: 1000px) { .swatches { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 560px) { .swatches { grid-template-columns: repeat(2, 1fr); } }
 
+/* Related initiatives: a light touch of each initiative's brand color */
+.initiative { position: relative; overflow: hidden; }
+.initiative::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 3px; background: var(--brand); }
+.initiative h3 { display: flex; align-items: center; gap: 9px; }
+.initiative h3::before { content: ""; flex: none; width: 9px; height: 9px; border-radius: 50%; background: var(--brand); box-shadow: 0 0 0 3px color-mix(in srgb, var(--brand) 18%, transparent); }
+.initiative .text-link { color: var(--brand); }
+.initiative:hover { border-color: color-mix(in srgb, var(--brand) 40%, var(--line)); }
+
 /* Contact form */
 .contact-layout { display: grid; grid-template-columns: 1.35fr 1fr; gap: 28px; align-items: start; }
 .contact-side { display: grid; gap: 28px; }
