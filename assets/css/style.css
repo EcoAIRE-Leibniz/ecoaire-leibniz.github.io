@@ -615,3 +615,14 @@ p { margin: 0 0 1em; }
 .member-profiles a:hover, .member-profiles a:focus-visible { transform: translateY(-2px); box-shadow: 0 4px 10px -4px rgba(20,33,61,.35); }
 .member-profiles svg { width: 100%; height: 100%; display: block; }
 .member-profiles a[title="Google Scholar"], .member-profiles a[title="ORCID"] { border-radius: 50%; }
+
+/* Brand assets: slide template card */
+.template-card { display: grid; grid-template-columns: 1.35fr 1fr; gap: 32px; align-items: center; }
+.template-previews { position: relative; padding: 0 0 13% 13%; }
+.template-previews img { display: block; width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--line); box-shadow: 0 10px 28px -16px rgba(20,33,61,.45); background: #fff; }
+.template-previews img + img { position: absolute; left: 0; bottom: 0; width: 52%; transform: rotate(-2deg); }
+.template-info h3 { margin-bottom: .5em; }
+.template-tip { font-size: .92rem; color: var(--muted); }
+@media (max-width: 760px) {
+  .template-card { grid-template-columns: 1fr; }
+}
